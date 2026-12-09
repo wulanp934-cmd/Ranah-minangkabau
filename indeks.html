@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>RANAH RASA – Kuliner, Budaya, dan Warisan Minangkabau</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#FBF9F7;--surf:#fff;--ink:#241A18;--mute:#6B5B57;--red:#800000;--gold:#B8860B;--line:#E6DDD6;--hero:#800000;--herotx:#FFF3DC}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171110;--surf:#221918;--ink:#F3E9E4;--mute:#B7A39D;--red:#E57373;--gold:#E3B341;--line:#3A2C2A;--hero:#4A0000}}
+:root[data-theme="dark"]{--bg:#171110;--surf:#221918;--ink:#F3E9E4;--mute:#B7A39D;--red:#E57373;--gold:#E3B341;--line:#3A2C2A;--hero:#4A0000}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:3px solid var(--gold)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bar{max-width:1100px;margin:auto;padding:10px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font:700 22px Fraunces,Georgia,serif;color:var(--red);text-decoration:none;letter-spacing:.04em}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{padding:6px 12px;border-radius:99px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:500}
+nav a:hover{background:var(--line)}nav a.on{background:var(--red);color:#fff}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{max-width:1100px;margin:auto;padding:0 20px 60px}
+.hero{background:var(--hero);color:var(--herotx);margin:0 -20px;padding:48px 20px 0;position:relative;overflow:hidden}
+.hero .in{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:end}
+.hero h1{font-size:clamp(40px,7vw,78px);letter-spacing:.02em;margin-bottom:.25em}
+.hero p{max-width:46ch;font-size:19px}
+.btn{display:inline-block;background:var(--gold);color:#1B1412;padding:11px 22px;border-radius:99px;text-decoration:none;font-weight:600;margin:6px 8px 28px 0}
+.btn.alt{background:transparent;border:2px solid var(--herotx);color:var(--herotx)}
+.zig{height:22px;background:repeating-linear-gradient(135deg,var(--gold) 0 11px,transparent 11px 22px),repeating-linear-gradient(45deg,var(--gold) 0 11px,#0000 11px 22px);background-blend-mode:normal;opacity:.9}
+.page{display:none;padding-top:36px}
+.page:target{display:block}
+main:not(:has(.page:target)) #beranda{display:block}
+.page>h2{font-size:clamp(30px,5vw,46px);color:var(--red)}
+.lead{max-width:62ch;color:var(--mute);font-size:19px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card svg{display:block;width:100%;height:auto}
+.card div{padding:16px 18px 20px}.card h3{font-size:21px;margin-bottom:.3em}.card p{margin:0;font-size:15.5px;color:var(--mute)}
+.card small{display:block;color:var(--gold);font-weight:600;margin-bottom:4px;font-size:13.5px}
+.quote{border-left:5px solid var(--gold);padding:6px 0 6px 20px;margin:36px 0 0;font:500 22px/1.4 Fraunces,Georgia,serif;color:var(--red);max-width:44ch}
+.quote span{display:block;font:400 14px "Instrument Sans";color:var(--mute);margin-top:6px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:40px 0 10px}
+.tri div{border-top:4px solid var(--red);padding-top:12px}.tri h3{font-size:22px}.tri p{margin:0;color:var(--mute)}
+.tl{border-left:3px solid var(--gold);margin:10px 0 0 8px;padding-left:22px;max-width:70ch}
+.tl p{margin:0 0 18px;position:relative}.tl p::before{content:"";position:absolute;left:-30px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--red)}
+.tl b{color:var(--red)}
+footer{background:var(--surf);border-top:3px solid var(--gold);text-align:center;padding:26px 20px;color:var(--mute);font-size:14.5px}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.tri{grid-template-columns:1fr}.hero svg{max-width:420px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+nav a.on{background:none;color:var(--ink)}
+body:has(#beranda:target) nav a[href="#beranda"],body:not(:has(.page:target)) nav a[href="#beranda"],
+body:has(#kuliner:target) nav a[href="#kuliner"],
+body:has(#budaya:target) nav a[href="#budaya"],
+body:has(#seni:target) nav a[href="#seni"],
+body:has(#arsitektur:target) nav a[href="#arsitektur"],
+body:has(#jelajah:target) nav a[href="#jelajah"],
+body:has(#tentang:target) nav a[href="#tentang"]{background:var(--red);color:#fff}
+
+.photo{display:block;width:100%;height:150px;object-fit:cover}
+.wa-link{display:inline-flex;align-items:center;gap:9px;margin-top:12px;padding:10px 16px;border-radius:999px;background:#25D366;color:#fff;text-decoration:none;font-weight:600;font-size:15px;transition:filter .2s ease}
+.wa-link:hover{filter:brightness(.92)}
+.wa-link svg{width:22px;height:22px;flex:none}
+.wa-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero-photo{display:block;width:100%;max-width:420px;height:250px;object-fit:cover;border-radius:12px}
+
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="#beranda">RANAH RASA</a>
+<nav aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#kuliner">Kuliner</a><a href="#budaya">Budaya</a><a href="#seni">Seni</a><a href="#arsitektur">Arsitektur</a><a href="#jelajah">Jelajah Ranah</a><a href="#tentang">Tentang Kami</a></nav></div></header>
+<main>
+
+<section class="page" id="beranda">
+<div class="hero"><div class="in"><div>
+<h1>Ranah Rasa</h1>
+<p>Jelajahi kuliner, adat, kesenian, dan rumah gadang tanah Minangkabau. Dari dapur yang memasak rendang berjam-jam sampai surau tempat anak laki-laki belajar hidup.</p>
+<a class="btn" href="#kuliner">Cicipi kulinernya</a><a class="btn alt" href="#jelajah">Jelajah ranah</a></div>
+<img class="hero-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%2C%20Istano%20Basa%20Pagaruyung.jpg" alt="Foto Istano Basa Pagaruyung" loading="lazy">
+</div><div class="zig"></div></div>
+
+<div class="tri">
+<div><h3>Rasa</h3><p>Masakan Minang berani memakai cabai, santan, dan rempah, dan dimasak pelan agar tahan lama.</p></div>
+<div><h3>Adat</h3><p>Garis keturunan ibu, musyawarah, dan merantau membentuk cara orang Minang hidup bersama.</p></div>
+<div><h3>Warisan</h3><p>Tari, songket, silek, dan ukiran rumah gadang diwariskan dari generasi ke generasi.</p></div></div>
+<p class="quote">“Alam takambang jadi guru.”<span>Pepatah Minang: alam yang terbentang menjadi guru.</span></p>
+</section>
+
+<section class="page" id="kuliner"><h2>Kuliner</h2><p class="lead">Masakan Minang dikenal pedas, gurih, dan kaya santan. Berikut hidangan yang paling sering dicari.</p><div class="grid">
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rendang.png" alt="Foto Rendang Minangkabau" loading="lazy"><div><small>Dimasak sampai kuah mengering</small><h3>Rendang</h3><p>Daging sapi dimasak lama dalam santan dan bumbu hingga hitam pekat dan awet berhari-hari.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sate%20Padang.JPG" alt="Foto Sate Padang Minangkabau" loading="lazy"><div><small>Berkuah kental kuning</small><h3>Sate Padang</h3><p>Daging sapi atau jeroan ditusuk, dibakar, lalu disiram kuah kental dari tepung beras dan rempah.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gulai%20Kepala%20Kakap%20101436.jpg" alt="Foto Gulai Kepala Ikan Minangkabau" loading="lazy"><div><small>Kuah santan kunyit</small><h3>Gulai Kepala Ikan</h3><p>Gulai kental berwarna kuning dengan kepala ikan kakap yang dagingnya lembut.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20Padang.jpg" alt="Foto Soto Padang Minangkabau" loading="lazy"><div><small>Kuah bening gurih</small><h3>Soto Padang</h3><p>Irisan daging goreng dan perkedel dalam kuah kaldu bening, ditaburi kerupuk merah.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Dendeng%20balado.JPG" alt="Foto Dendeng Balado Minangkabau" loading="lazy"><div><small>Daging tipis berbumbu cabai</small><h3>Dendeng Balado</h3><p>Daging sapi diiris tipis, digoreng kering, lalu disiram sambal cabai merah.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lamang%20Tapai%20khas%20Sumatera%20barat.jpg" alt="Foto Lamang Tapai Minangkabau" loading="lazy"><div><small>Ketan dalam bambu</small><h3>Lamang Tapai</h3><p>Ketan dan santan dibakar dalam bambu, biasa disantap dengan tapai saat hari besar.</p></div></article>
+</div></section>
+<section class="page" id="budaya"><h2>Budaya</h2><p class="lead">Adat Minangkabau berpijak pada falsafah “adat basandi syarak, syarak basandi Kitabullah”: adat bersendi agama, agama bersendi Al-Qur’an.</p><div class="grid">
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pakaian%20Barelek%20adat%20Solok.jpg" alt="Foto Sistem matrilineal Minangkabau" loading="lazy"><div><small>Garis keturunan ibu</small><h3>Sistem matrilineal</h3><p>Suku dan harta pusaka diwariskan lewat perempuan. Peran laki-laki tetap besar sebagai mamak dan penghulu.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Penghulu%20adat%20minangkabau.jpg" alt="Foto Tigo Tungku Sajarangan Minangkabau" loading="lazy"><div><small>Tiga unsur pemimpin</small><h3>Tigo Tungku Sajarangan</h3><p>Ninik mamak, alim ulama, dan cadiak pandai memimpin nagari bersama-sama lewat musyawarah.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Perkampungan%20Minangkabau%20di%20kaku%20Bukit.jpg" alt="Foto Merantau Minangkabau" loading="lazy"><div><small>Mencari ilmu dan rezeki</small><h3>Merantau</h3><p>Anak laki-laki muda didorong merantau agar dewasa dan membawa pulang pengalaman.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pacu%20Jawi%20Tanah%20Datar.jpg" alt="Foto Pacu Jawi Minangkabau" loading="lazy"><div><small>Balap sapi di sawah</small><h3>Pacu Jawi</h3><p>Tradisi di Tanah Datar usai panen: sapi berpasangan berlari di sawah berlumpur.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Penghulu%20adat%20minangkabau.jpg" alt="Foto Batagak Penghulu Minangkabau" loading="lazy"><div><small>Pengangkatan pemimpin kaum</small><h3>Batagak Penghulu</h3><p>Upacara adat saat suatu kaum melantik penghulu baru, lengkap dengan jamuan dan pidato adat.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tabuik%20di%20Pariaman%2C%20Sumatra%20Barat.jpg" alt="Foto Tabuik Minangkabau" loading="lazy"><div><small>Perayaan di Pariaman</small><h3>Tabuik</h3><p>Pesta tahunan pada bulan Muharram dengan menara hias besar yang diarak ke pantai.</p></div></article>
+</div></section>
+<section class="page" id="seni"><h2>Seni</h2><p class="lead">Kesenian Minang hidup dalam gerak, bunyi, benang, dan logam.</p><div class="grid">
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tari%20Piring%20Minangkabau.jpg" alt="Foto Tari Piring Minangkabau" loading="lazy"><div><small>Piring di telapak tangan</small><h3>Tari Piring</h3><p>Penari menari lincah memegang piring, kadang menginjak pecahan kaca, sebagai wujud syukur panen.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pertunjukan%20kesenian%20randai%20minangkabau.jpg" alt="Foto Randai Minangkabau" loading="lazy"><div><small>Teater rakyat</small><h3>Randai</h3><p>Gabungan cerita, nyanyian, dan silek yang dimainkan membentuk lingkaran.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Saluang.jpg" alt="Foto Saluang Minangkabau" loading="lazy"><div><small>Seruling bambu</small><h3>Saluang</h3><p>Alat musik tiup dari bambu tipis, dimainkan dengan teknik napas tanpa putus.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pakaian%20Songket.jpg" alt="Foto Songket Pandai Sikek Minangkabau" loading="lazy"><div><small>Tenun benang emas</small><h3>Songket Pandai Sikek</h3><p>Kain tenun dengan motif benang emas dari Nagari Pandai Sikek, Tanah Datar.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Silek%20Lanyah%20Kubu%20Gadang%2C%20Minangkabau.jpg" alt="Foto Silek Minangkabau" loading="lazy"><div><small>Seni bela diri</small><h3>Silek</h3><p>Silat Minang melatih fisik dan budi, dan sering dipelajari anak muda di surau.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kantor%20Wali%20Nagari%20Koto%20Gadang.jpg" alt="Foto Koto Gadang, Agam, Sumatera Barat" loading="lazy"><div><small>Kerajinan logam halus</small><h3>Perak Koto Gadang</h3><p>Perhiasan dan hiasan perak filigri dari Koto Gadang, Agam.</p></div></article>
+</div></section>
+<section class="page" id="arsitektur"><h2>Arsitektur</h2><p class="lead">Rumah Gadang bukan sekadar tempat tinggal. Ia lambang kaum, tempat musyawarah, dan pusat upacara adat.</p><div class="grid">
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%2C%20Istano%20Basa%20Pagaruyung.jpg" alt="Foto Rumah Gadang Minangkabau" loading="lazy"><div><small>Atap gonjong</small><h3>Rumah Gadang</h3><p>Atap melengkung seperti tanduk kerbau. Bentuk rumah memuat falsafah hidup orang Minang.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%20dan%20Rangkiang.jpg" alt="Foto Rangkiang Minangkabau" loading="lazy"><div><small>Lumbung padi</small><h3>Rangkiang</h3><p>Bangunan kecil di halaman untuk menyimpan padi, dengan fungsi seperti lumbung cadangan kaum.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%20Matur%203.jpg" alt="Foto Ukiran Itiak Pulang Patang Minangkabau" loading="lazy"><div><small>Motif itik pulang sore</small><h3>Ukiran Itiak Pulang Patang</h3><p>Motif ukiran bergaris rapi yang melambangkan keteraturan dan kebersamaan.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%20Matur%205.jpg" alt="Foto Ukiran Kaluak Paku Minangkabau" loading="lazy"><div><small>Motif pakis melingkar</small><h3>Ukiran Kaluak Paku</h3><p>Sulur pakis melambangkan pelajaran: anak dibimbing orang tua dan mamak.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%2C%20Istano%20Basa%20Pagaruyung.jpg" alt="Foto Istano Basa Pagaruyung Minangkabau" loading="lazy"><div><small>Replika istana raja</small><h3>Istano Basa Pagaruyung</h3><p>Bangunan megah di Batusangkar yang menggambarkan istana kerajaan Pagaruyung.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Surau%20Baitul%20Jalil%20oleh%20Denas.jpg" alt="Foto Surau Minangkabau" loading="lazy"><div><small>Tempat belajar dan tidur</small><h3>Surau</h3><p>Surau bagi anak laki-laki adalah tempat mengaji, belajar silek, dan menginap.</p></div></article>
+</div></section>
+
+<section class="page" id="jelajah"><h2>Jelajah Ranah</h2><p class="lead">Wilayah inti Minangkabau disebut Luhak Nan Tigo: Tanah Datar, Agam, dan Limapuluh Kota. Dari sana orang Minang merantau ke seluruh Nusantara.</p>
+<div class="grid">
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jam%20Gadang%20Bukittinggi.jpg" alt="Foto Bukittinggi Minangkabau" loading="lazy"><div><small>Kota Jam Gadang</small><h3>Bukittinggi</h3><p>Kota di dataran tinggi dengan Jam Gadang, Pasar Atas, dan Lubang Jepang.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/DanauManinjau.jpg" alt="Foto Danau Maninjau Minangkabau" loading="lazy"><div><small>Danau kawah</small><h3>Danau Maninjau</h3><p>Danau luas di kaki bukit di Agam, terkenal dengan kelok 44 dan sunyi pagi hari.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ngarai%20sianok.jpg" alt="Foto Ngarai Sianok Minangkabau" loading="lazy"><div><small>Lembah curam</small><h3>Ngarai Sianok</h3><p>Ngarai hijau di tepi Bukittinggi, tempat jalan setapak dan pemandangan memukau.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Gadang%2C%20Istano%20Basa%20Pagaruyung.jpg" alt="Foto Batusangkar Minangkabau" loading="lazy"><div><small>Pusat Pagaruyung</small><h3>Batusangkar</h3><p>Kota di Tanah Datar yang menyimpan Istano Basa Pagaruyung dan situs sejarah.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lembah%20Harau.jpg" alt="Foto Lembah Harau Minangkabau" loading="lazy"><div><small>Tebing granit</small><h3>Lembah Harau</h3><p>Tebing batu menjulang dan air terjun di Kabupaten Limapuluh Kota.</p></div></article>
+<article class="card"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Danau%20singkarak.jpg" alt="Foto Danau Singkarak Minangkabau" loading="lazy"><div><small>Danau terluas di Sumbar</small><h3>Danau Singkarak</h3><p>Danau besar tempat hidup ikan bilih, sering menjadi lintasan balap sepeda.</p></div></article>
+</div>
+<h3 style="margin-top:44px">Jejak sejarah singkat</h3>
+<div class="tl">
+<p><b>Abad ke-14.</b> Adityawarman mendirikan kerajaan di pedalaman Minang, yang kemudian dikenal sebagai Kerajaan Pagaruyung.</p>
+<p><b>Awal abad ke-19.</b> Kaum Padri dan kaum adat berselisih. Belanda ikut campur dan Perang Padri pecah.</p>
+<p><b>1837.</b> Benteng Bonjol jatuh. Tuanku Imam Bonjol, pemimpin Padri, kemudian diasingkan.</p>
+<p><b>Abad ke-20.</b> Tokoh-tokoh Minang seperti Mohammad Hatta, Sutan Sjahrir, dan Haji Agus Salim berperan besar dalam pergerakan nasional.</p></div></section>
+
+<section class="page" id="tentang"><h2>Tentang Kami</h2>
+<p class="lead">Ranah Rasa adalah proyek pustaka digital yang mengenalkan kuliner, budaya, dan warisan tradisional Minangkabau kepada pembaca muda di dalam dan luar Sumatera Barat.</p>
+<div class="tri"><div><h3>Tujuan</h3><p>Merawat pengetahuan tradisi agar mudah dibaca, dicari, dan dibagikan.</p></div>
+<div><h3>Cara kerja</h3><p>Kami menyusun ringkasan dari narasumber budaya, buku, dan pengalaman langsung di nagari.</p></div>
+<div><h3>Ikut berkontribusi</h3><p>Punya resep keluarga, foto, atau cerita adat? Hubungi kami melalui WhatsApp atau surel redaksi@ranahrasa.example.</p><a class="wa-link" href="https://wa.me/6285171200585" target="_blank" rel="noopener noreferrer" aria-label="Hubungi kami melalui WhatsApp di 085171200585"><svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16.02 3C8.86 3 3.04 8.8 3.04 15.94c0 2.28.6 4.5 1.74 6.45L3 29l6.78-1.77a13.1 13.1 0 0 0 6.23 1.58h.01c7.15 0 12.97-5.8 12.98-12.94A12.86 12.86 0 0 0 25.2 6.7 12.9 12.9 0 0 0 16.02 3zm0 23.6h-.01a10.9 10.9 0 0 1-5.56-1.52l-.4-.24-4.02 1.05 1.07-3.9-.26-.4a10.7 10.7 0 0 1-1.65-5.65c0-5.97 4.87-10.82 10.85-10.82a10.77 10.77 0 0 1 7.67 3.17 10.74 10.74 0 0 1 3.17 7.66c0 5.97-4.87 10.82-10.86 10.82zm5.96-8.1c-.33-.16-1.94-.96-2.24-1.07-.3-.11-.52-.16-.74.16-.22.33-.85 1.07-1.04 1.29-.19.22-.38.25-.71.08-.33-.16-1.38-.51-2.63-1.63-.97-.86-1.63-1.92-1.82-2.25-.19-.33-.02-.5.14-.66.15-.15.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.06-.41-.03-.57-.08-.16-.74-1.78-1.02-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.7 0 1.59 1.17 3.12 1.33 3.34.16.22 2.3 3.5 5.57 4.91.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.94-.79 2.22-1.56.27-.77.27-1.43.19-1.56-.08-.14-.3-.22-.63-.38z"/></svg><span>Kontak Kami via WhatsApp</span></a></div></div>
+<p class="lead" style="margin-top:28px;font-size:16px">Foto pada situs ini berasal dari Wikimedia Commons dan sumber dokumentasi terkait. Informasi bersifat ringkas dan dapat berbeda antar nagari.</p></section>
+</main>
+<footer>© 2026 Ranah Rasa. Dibuat untuk melestarikan budaya Minangkabau.</footer>
+
+</body>
+</html>
